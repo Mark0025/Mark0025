@@ -11,6 +11,9 @@
 - Hetzner: no container there runs from this repo [compose folders' git remotes, homelab-status, diagram server]
 - Homepage: https://aireinvestor.com [GitHub]
 
+## Working in it
+- Files present: `README.md` [repo files on GitHub]
+
 ## Unknown (no source has it yet)
 - which business it belongs to
 - how to run and test it (no package.json scripts)
